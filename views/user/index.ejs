@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>All Items</title>
+</head>
+<body>
+  <h1>All Items</h1>
+
+  <ul>
+    <% items.forEach(item => { %>
+      <li>
+        <strong><%= item.item_name %></strong> 
+        (Company: <%= item.item_company %>, Qty: <%= item.quantity %>, Price: <%= item.item_price %>, Category: <%= item.category %>)
+        <a href="/<%= item.item_id %>">View</a>
+      </li>
+    <% }) %>
+  </ul>
+
+  <a href="/admin">Admin Panel</a>
+</body>
+</html>
